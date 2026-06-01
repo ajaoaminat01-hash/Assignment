@@ -1,0 +1,43 @@
+body{
+    background: linear-gradient(to left,#C33764,#1D2671);
+    padding: 50px;
+    place-items: center; 
+    /* font-weight: bolder; */
+    font-family: 'Trebuchet MS', 
+    'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+form{ 
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+     font-weight: bolder; 
+    /* width: 200px; */
+    padding: 20px;
+    /* border: 4px dotted white; */
+    border-radius: 10px;
+}  
+h3{
+    color: plum;
+    font-style: 70px;
+    font-weight: bolder;
+}
+p{
+    color: plum;
+}
+button{
+    border-radius: 8px;
+    background-color: plum;
+    border: none;
+    width: 100%;
+    padding: 14px;
+    text-decoration: none;
+}
+input{
+    border-radius: 8px;
+    border: 2px solid plum ;
+}
+.signup-text  p{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
